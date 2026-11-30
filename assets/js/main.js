@@ -37,6 +37,8 @@ if (banner) {
     actual = (i + diapos.length) % diapos.length;
     diapos.forEach((d, n) => d.classList.toggle('activa', n === actual));
     [...puntos.children].forEach((p, n) => p.setAttribute('aria-current', String(n === actual)));
+    const toma = document.querySelector('#toma');
+    if (toma) toma.textContent = `Toma ${String(actual + 1).padStart(2, '0')}`;
   };
   const arrancar = () => {
     clearInterval(temporizador);
