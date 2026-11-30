@@ -1,0 +1,20 @@
+# Web de Sara Ruiz Sardón
+
+Web estática (HTML y CSS, sin frameworks) servida con GitHub Pages desde la rama `main`.
+
+## Estructura
+
+- `index.html`: inicio, actriz y directora, he trabajado con, colaboraciones, resumen de cursos y contacto.
+- `cursos.html`: maqueta de cursos online y presenciales (sin pagos todavía).
+- `tienda.html`: página reservada para la futura tienda. No está enlazada desde el menú.
+- `assets/css/styles.css`: estilos. Los colores se cambian en las variables del principio.
+- `assets/js/main.js`: menú móvil y formulario de contacto.
+- `assets/img/`: fotos y logos.
+
+## Pendiente
+
+- Sustituir los textos entre corchetes `[...]` por el contenido real.
+- Añadir la foto de Sara y los logos de "He trabajado con".
+- Conectar el formulario de contacto a un servicio de envío (ver `assets/js/main.js`).
+- Enlaces reales a redes sociales en el pie.
+- Pagos de cursos y tienda (los puntos marcados con `FUTURO` en el código).
