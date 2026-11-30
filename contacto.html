@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Sara Ruiz Sardón</title>
+  <meta name="description" content="Contacta con Sara Ruiz Sardón.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html">Sara Ruiz Sardón</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul class="nav" id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="colaboraciones.html">Colaboraciones</a></li>
+        <li><a href="libros.html">Libros</a></li>
+        <li><a href="otros-trabajos.html">Otros trabajos</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        <!-- FUTURO: <li><a href="tienda.html">Tienda</a></li> -->
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor" style="display:block">
+        <p class="etiqueta">Hablemos</p>
+        <h1>Contacto</h1>
+        <p class="roles">Para colaboraciones, cursos, proyectos como actriz o directora, o prensa.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="contenedor">
+        <!-- PENDIENTE: conectar el envío (ver assets/js/main.js) -->
+        <form id="formulario-contacto" action="#" method="post">
+          <label>Nombre
+            <input type="text" name="nombre" autocomplete="name" required>
+          </label>
+          <label>Correo electrónico
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>Motivo
+            <select name="motivo">
+              <option>Colaboración</option>
+              <option>Cursos</option>
+              <option>Libros</option>
+              <option>Proyecto como actriz</option>
+              <option>Proyecto como directora</option>
+              <option>Prensa</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label>Mensaje
+            <textarea name="mensaje" required></textarea>
+          </label>
+          <div><button class="boton" type="submit">Enviar mensaje</button></div>
+          <p class="aviso" id="aviso-formulario" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© <span class="anio-actual"></span> Sara Ruiz Sardón</span>
+      <span>
+        <!-- PENDIENTE: enlaces reales a redes -->
+        <a href="#">Instagram</a> · <a href="contacto.html">Contacto</a>
+      </span>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
