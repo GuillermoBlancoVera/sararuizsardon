@@ -4,7 +4,7 @@ Web estática (HTML y CSS, sin frameworks) servida con GitHub Pages desde la ram
 
 ## Estructura
 
-- `index.html`: inicio (presentación, carrera y "He trabajado con").
+- `index.html`: inicio (nombre en grande, descripción, banner de fotos y "He trabajado con").
 - `cursos.html`: maqueta de cursos online y presenciales (sin pagos todavía).
 - `colaboraciones.html`: colaboraciones con marcas y medios.
 - `libros.html`: libros.
@@ -18,7 +18,7 @@ Web estática (HTML y CSS, sin frameworks) servida con GitHub Pages desde la ram
 ## Pendiente
 
 - Sustituir los textos entre corchetes `[...]` por el contenido real.
-- Añadir la foto de Sara y los logos de "He trabajado con".
+- Añadir las fotos de Sara al banner del inicio (`assets/img/banner/`) y los logos de "He trabajado con".
 - Conectar el formulario de contacto a un servicio de envío (ver `assets/js/main.js`).
 - Enlaces reales a redes sociales en el pie.
 - Pagos de cursos y tienda (los puntos marcados con `FUTURO` en el código).

@@ -26,5 +26,32 @@ if (formulario) {
   });
 }
 
+// Banner tipo vídeo: cambia de foto cada pocos segundos
+const banner = document.querySelector('#banner');
+if (banner) {
+  const diapos = [...banner.querySelectorAll('.diapo')];
+  const puntos = banner.querySelector('.puntos');
+  let actual = 0;
+  let temporizador;
+  const mostrar = (i) => {
+    actual = (i + diapos.length) % diapos.length;
+    diapos.forEach((d, n) => d.classList.toggle('activa', n === actual));
+    [...puntos.children].forEach((p, n) => p.setAttribute('aria-current', String(n === actual)));
+  };
+  const arrancar = () => {
+    clearInterval(temporizador);
+    temporizador = setInterval(() => mostrar(actual + 1), 5000);
+  };
+  diapos.forEach((_, n) => {
+    const p = document.createElement('button');
+    p.type = 'button';
+    p.setAttribute('aria-label', `Foto ${n + 1}`);
+    p.addEventListener('click', () => { mostrar(n); arrancar(); });
+    puntos.appendChild(p);
+  });
+  mostrar(0);
+  if (diapos.length > 1) arrancar();
+}
+
 // Año del pie
 document.querySelectorAll('.anio-actual').forEach((el) => { el.textContent = new Date().getFullYear(); });
