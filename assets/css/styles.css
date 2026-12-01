@@ -104,6 +104,14 @@ blockquote.tarjeta cite { font-family: var(--cuerpo); font-style: normal; font-s
 .valoracion .sobre { color: var(--texto-suave); font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
 #lectoras .datos { max-width: 36rem; margin-bottom: 1.2rem; }
 
+.prensa { text-align: left; display: flex; flex-direction: column; }
+.prensa .chip { align-self: flex-start; }
+.prensa h3 { font-size: 1.4rem; line-height: 1.25; }
+.prensa h3 a { color: var(--oscuro); text-decoration: none; }
+.prensa h3 a:hover { color: var(--acento); }
+.prensa p:last-child { margin-top: auto; font-weight: 700; }
+.prensa p:last-child a { text-decoration: none; }
+
 /* Sobre mí, en el inicio */
 .presentacion .contenedor.sobre-mi { max-width: var(--ancho); display: grid; grid-template-columns: minmax(220px, 360px) 1fr; gap: 3.5rem; align-items: center; text-align: left; }
 .sobre-mi .botones { justify-content: flex-start; }
