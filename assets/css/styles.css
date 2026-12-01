@@ -98,6 +98,12 @@ section.alt { background: var(--fondo-alt); }
 blockquote.tarjeta { margin: 0; font-family: var(--titulos); font-style: italic; font-size: 1.35rem; line-height: 1.35; }
 blockquote.tarjeta cite { font-family: var(--cuerpo); font-style: normal; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--acento-oscuro); }
 
+.valoracion { display: flex; align-items: baseline; justify-content: center; gap: .8rem; flex-wrap: wrap; margin: .5rem 0 1.6rem; }
+.valoracion .nota { font-family: var(--titulos); font-size: clamp(3.5rem, 9vw, 5.5rem); line-height: 1; color: var(--oscuro); font-weight: 600; }
+.valoracion .estrellas-nota { font-size: 1.7rem; letter-spacing: .15em; margin-right: -.15em; color: transparent; background: linear-gradient(90deg, var(--dorado) 90%, #cdbbdc 90%); -webkit-background-clip: text; background-clip: text; } /* 4,57 de 5 */
+.valoracion .sobre { color: var(--texto-suave); font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+#lectoras .datos { max-width: 36rem; margin-bottom: 1.2rem; }
+
 /* Sobre mí, en el inicio */
 .presentacion .contenedor.sobre-mi { max-width: var(--ancho); display: grid; grid-template-columns: minmax(220px, 360px) 1fr; gap: 3.5rem; align-items: center; text-align: left; }
 .sobre-mi .botones { justify-content: flex-start; }
