@@ -17,7 +17,7 @@ Web estática (HTML y CSS, sin frameworks) servida con GitHub Pages desde la ram
 
 ## Pendiente
 
-- Sustituir los textos entre corchetes `[...]` por el contenido real.
+- Sustituir los textos entre corchetes `[...]` que quedan por el contenido real.
 - Añadir las fotos de Sara al banner del inicio (`assets/img/banner/`) y los logos de "He trabajado con".
 - Conectar el formulario de contacto a un servicio de envío (ver `assets/js/main.js`).
 - Pagos de cursos y tienda (los puntos marcados con `FUTURO` en el código).

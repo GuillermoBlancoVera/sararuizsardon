@@ -90,6 +90,20 @@ section.alt { background: var(--fondo-alt); }
 .destacado-libro { font-family: var(--titulos); font-style: italic; font-size: clamp(1.4rem, 3vw, 1.8rem); line-height: 1.3; color: var(--oscuro); }
 .libro-destacado .meta { font-size: .88rem; color: var(--texto-suave); }
 
+.cubierta { width: 100%; height: auto; border-radius: 4px 10px 10px 4px; box-shadow: 0 25px 45px -22px rgba(43, 31, 69, .9); }
+.credito { font-size: .72rem; color: var(--texto-suave); margin: .8rem 0 0; line-height: 1.4; }
+.libro-destacado { align-items: start; }
+.faja { display: inline-block; background: #d7263d; color: #fff; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; padding: .5rem .9rem; border-radius: 4px; }
+.citas { margin-top: 3rem; }
+blockquote.tarjeta { margin: 0; font-family: var(--titulos); font-style: italic; font-size: 1.35rem; line-height: 1.35; }
+blockquote.tarjeta cite { font-family: var(--cuerpo); font-style: normal; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--acento-oscuro); }
+
+/* Sobre mí, en el inicio */
+.presentacion .contenedor.sobre-mi { max-width: var(--ancho); display: grid; grid-template-columns: minmax(220px, 360px) 1fr; gap: 3.5rem; align-items: center; text-align: left; }
+.sobre-mi .botones { justify-content: flex-start; }
+.retrato { border-radius: 999px 999px 24px 24px; overflow: hidden; border: 6px solid rgba(255, 255, 255, .8); box-shadow: 0 30px 50px -28px rgba(82, 54, 148, .8); aspect-ratio: 4 / 5; }
+.retrato img { width: 100%; height: 100%; object-fit: cover; }
+
 /* Trayectoria */
 .lista-trabajos { list-style: none; margin: 0; padding: 0; }
 .lista-trabajos li { padding: .9rem 0; border-bottom: 1px solid rgba(111, 79, 189, .22); display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; }
@@ -215,6 +229,11 @@ h2::after { content: "✦"; display: block; font-size: .9rem; color: var(--dorad
   .portada { padding: 3rem 0; }
   .portada .contenedor, .dos-columnas { grid-template-columns: 1fr; }
   .libro-destacado { grid-template-columns: 1fr; gap: 2rem; }
+  .libro-destacado .cubierta { max-width: 16rem; margin: 0 auto; }
+  .libro-destacado .credito { text-align: center; }
+  .presentacion .contenedor.sobre-mi { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+  .sobre-mi .botones { justify-content: center; }
+  .retrato { max-width: 15rem; margin: 0 auto; }
   .portada-libro.grande { max-width: 15rem; margin: 0 auto; }
   .menu-btn { display: block; }
   .nav { display: none; position: absolute; top: 3.75rem; left: 0; right: 0; flex-direction: column; gap: 0; background: #fbf4fa; border-bottom: 1px solid var(--borde); padding: .5rem 1.25rem 1rem; }
