@@ -5,7 +5,7 @@ Web estática (HTML y CSS, sin frameworks) servida con GitHub Pages desde la ram
 ## Estructura
 
 - `index.html`: inicio (nombre en grande, descripción, banner de fotos y "He trabajado con").
-- `cursos.html`: maqueta de cursos online y presenciales (sin pagos todavía).
+- `cursos.html`: mentorías online y maqueta de cursos online y presenciales (sin pagos todavía).
 - `colaboraciones.html`: colaboraciones con marcas y medios.
 - `libros.html`: libros.
 - `otros-trabajos.html`: trabajo como actriz y directora.
